@@ -9,4 +9,4 @@ NOTE: Release versions specified are not exact. They are simply meant as placeho
 * Create a "beta" update link and point it to "8.30" directory that is created.
 * Make "8.29" release LIVE by pointing current "yr" link to "8.29" directory. This will allow users to see the updates drop down and choose the "beta" or "live" options upon updating.
 * Allow time for public beta to get some use.
-* When enough time has passed or everything appears to be stable, point "live" to "8.30" directory.
+* When enough time has passed or everything appears to be stable, point "live" link to "8.30" directory.
