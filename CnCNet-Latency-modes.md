@@ -8,7 +8,7 @@ There is very little latency between players and no input delay will be experien
  **Latency Mode - 2 - Super** 
 There is a low level of latency between players with a little amount of input delay.
 
- **Latency Mode - 3 - Excellent** 
+ **Latency Mode - 3 - Excellent** <br/>
  **Latency Mode - 4 - Very Good** 
 There is a low-medium level of latency between players with a small amount of input delay. 
 
