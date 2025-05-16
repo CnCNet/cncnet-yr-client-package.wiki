@@ -59,7 +59,7 @@ This guide outlines the steps for updating, building, and packaging the `xna-cnc
 10. **Run the packaged client to test:**
     - Launch: `CnCNetYRLauncher.exe`
     - Verify the version hash and client version in the online lobby.
-    - Does it weerrk?
+    - Does it work?
 
 11. **Push changes:**
     - Create a new branch and push for review 
