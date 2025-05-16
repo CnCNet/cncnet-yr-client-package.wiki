@@ -62,6 +62,4 @@ This guide outlines the steps for updating, building, and packaging the `xna-cnc
     - Does it weerrk?
 
 11. **Push changes:**
-    - Create a new branch and push for review  
-      _or_  
-    - Don't Push directly to `develop`. (Neogrant)
+    - Create a new branch and push for review 
