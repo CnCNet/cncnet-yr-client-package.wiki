@@ -34,7 +34,7 @@ This guide outlines the steps for updating, building, and packaging the `xna-cnc
    ```
 
 5. **Update the release version and Git hash:**
-   - Edit: `MainMenu/MainMenuForm.cs`
+   - Edit: `DXMainClient/DXGUI/Multiplayer/CnCNet/CnCNetLobby.cs` or `MainMenu/MainMenuForm.cs` 
    - Example commit: [ee5eda](https://github.com/CnCNet/xna-cncnet-client/commit/ee5eda426103c3befa6ce14665b3ce285181383f)
 
 
