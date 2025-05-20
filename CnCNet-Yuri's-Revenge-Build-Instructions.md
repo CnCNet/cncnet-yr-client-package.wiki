@@ -67,10 +67,10 @@ This guide outlines the steps for updating, building, and packaging the `xna-cnc
 
 ## Updating the Yuris Revenge Package:
 
-1. ** Make new draft release on github:**
-   -Go to https://github.com/CnCNet/cncnet-yr-client-package/releases and click 'Draft a New Release'
+1. **Make new draft release on github:**
+   - Go to https://github.com/CnCNet/cncnet-yr-client-package/releases and click 'Draft a New Release'
 
-2. ** Increment or choose a new tag:**
+2. **Increment or choose a new tag:**
    - Choose tag: yr-8.73 just increment the version, if a hot fix increment 0.0.1, normal release increment 0.1
 
 3. **Ensure branch is develop:**
