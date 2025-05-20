@@ -1,8 +1,8 @@
-Build & Package Workflow
+## Build & Package Workflow
 
-This guide outlines the steps for updating, building, and packaging the `xna-cncnet-client` release for Red Alert 2: Yuri’s Revenge.
+This guide outlines the steps for updating, building, and packaging the `xna-cncnet-client` release for Red Alert 2: Yuri’s Revenge and publishing a new version of the client for players.
 
-## Steps
+## Updating the Base XNA Client for the package
 
 1. **Clone the repository (if not already cloned):**
    ```bash
@@ -65,7 +65,7 @@ This guide outlines the steps for updating, building, and packaging the `xna-cnc
     - Create a new branch and push for review 
 
 
-## To update the Live Release of the Yuri's Revenge Client we must then proceed with the below steps:
+## Updating the Yuris Revenge Package:
 
 1. ** Make new draft release on github:**
    -Go to https://github.com/CnCNet/cncnet-yr-client-package/releases and click 'Draft a New Release'
