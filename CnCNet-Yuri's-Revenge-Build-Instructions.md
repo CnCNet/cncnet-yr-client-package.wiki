@@ -80,7 +80,7 @@ This guide outlines the steps for updating, building, and packaging the `xna-cnc
    - Click 'Publish Release', this triggers Github actions to automatically create a release build on the server, 5-10mins.
 
 5. **WinSCP:**
-   - Once it's done, open Winscp or putty to connect to the server and go to: /home/cncnet/downloads.cncnet.org/public/updates/games/yr/updates you will see a directory created with the version you specified.
+   - Once it's done, open Winscp or putty to connect to the "new-secure" server and go to: /home/cncnet/downloads.cncnet.org/public/updates/games/yr/updates you will see a directory created with the version you specified.
 
 6. **WinSCP Server Steps:**
    *  At /home/cncnet/downloads.cncnet.org/public/updates/games/yr you can update the link for DEV, LIVE, the client will then use those builds
