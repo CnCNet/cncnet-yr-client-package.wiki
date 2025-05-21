@@ -84,8 +84,8 @@ This guide outlines the steps for updating, building, and packaging the `xna-cnc
 
 6. **WinSCP Server Steps:**
    *  At /home/cncnet/downloads.cncnet.org/public/updates/games/yr you can update the link for DEV, LIVE, the client will then use those builds
-   *  To test in DEV: edit linkdev to the new version e.g. updates/8.73.0. Always best to test the update in DEV first
-   *  To update live: edit linklive to the new version e.g. updates/8.73.0
+   *  To test in DEV: edit symbolic link for dev to the new version e.g. updates/8.73.0. Always best to test the update in DEV first
+   *  To update live: edit symbolic link for live to the new version e.g. updates/8.73.0
 
 7. **Client Test:**
    - Open client and download the update and make sure it downloads successfully
