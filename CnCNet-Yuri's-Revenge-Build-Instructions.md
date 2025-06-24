@@ -2,67 +2,38 @@ Build & Package Workflow
 
 This guide outlines the steps for updating, building, and packaging the `xna-cncnet-client` release for Red Alert 2: Yuri’s Revenge and publishing a new version of the client for players.
 
-## Updating the Base XNA Client for the package
+## Updating the XNA CnCNet Client binaries for the package
 
-1. **Clone the repository (if not already cloned):**
-   ```bash
-   git clone git@github.com:CnCNet/xna-cncnet-client.git
-   cd xna-cncnet-client
-   ```
+1. **Download the latest client binaries release:**
+   - Find the latest released client from [XNA CnCNet Client repo releases page](https://github.com/CnCNet/xna-cncnet-client/releases).
+   - Download the `[xna-cncnet-client-X.Y.Z.7z]` file, inside of which the updated `Resources` folder should reside.
+   - Make note of any migration steps noted in the release.
 
-2. **Pull the latest `develop` branch or checkout a specific release commit:**
-   ```bash
-   git checkout develop
-   git pull origin develop
-   # OR: git checkout <commit-hash>
-   ```
-
-3. **Switch to `yr/develop` branch:**
-   - If it doesn't exist locally:
-     ```bash
-     git checkout -b yr/develop origin/yr/develop
-     ```
-   - If it already exists locally:
-     ```bash
-     git checkout yr/develop
-     git pull origin yr/develop
-     ```
-
-4. **Merge changes from `develop`:**
-   ```bash
-   git merge develop
-   ```
-
-5. **Update the release version and Git hash:**
-   - Edit: `DXMainClient/DXGUI/Multiplayer/CnCNet/CnCNetLobby.cs` or `MainMenu/MainMenuForm.cs` 
-   - Example commit: [ee5eda](https://github.com/CnCNet/xna-cncnet-client/commit/ee5eda426103c3befa6ce14665b3ce285181383f)
-
-
-6. **Run the client in Visual Studio to ensure it compiles and launches correctly.**
-    - Commit the change and latest merged files to the `yr/develop` branch once complete.
-
-7. **Build the client using the build script:**
-   - Go to the `scripts` folder
-   - Double-click `Build.bat`
-
-8. **Copy the compiled output:**
-   - Find the compiled files in:  
-     `Compiled/YR/Resources/`
-   - Copy **all** files from there.
-
-9. **Paste files into the package repository:**
+2. **Clean up old binaries folders:**
    - Go to your local `cncnet-yr-client-package` repo.
-   - Paste into:  
-     `package/Resources/`  
-   - You **must** get a prompt to replace files. If not, you're in the wrong directory.
+   - Go to
+     `package/Resources/`
+   - Delete `Binaries` and `BinariesNET8` to ensure that no obsolete/renamed library files remain.
 
-10. **Run the packaged client to test:**
-    - Launch: `CnCNetYRLauncher.exe`
-    - Verify the version hash and client version in the online lobby.
-    - Does it work?
+3. **Paste files into the package repository:**
+   - Go to your local `cncnet-yr-client-package` repo.
+   - Unarchive `Resources` folder from `[xna-cncnet-client-X.Y.Z.7z]` file downloaded earlier into the folder:  
+     `package/`  
+   - You **must** get a prompt to replace `package/Resources/` folder and files inside it. If not, you're in the wrong directory.
 
-11. **Push changes:**
-    - Create a new branch and push for review 
+4. **Apply the migration steps:**
+   - If updating to next version: follow the instructions from release notes mentioned in step 1.
+   - If updating skipping multiple versions, either:
+     - look up all release notes skipped and apply migrations;
+     - or refer to the [client docs on migration](https://github.com/CnCNet/xna-cncnet-client/blob/develop/Docs/Migration.md).
+
+5. **Run the packaged client to test:**
+   - Launch: `CnCNetYRLauncher.exe` on Windows or `YRLauncherUnix.sh` on Linux/Mac.
+   - Verify the version hash and client version in the online lobby.
+   - Does it work? If no - you missed some migration steps or screwed up somewhere in the steps above, verify your changes or start anew.
+
+6. **Push changes:**
+   - Create a new branch and push for review.
 
 
 ## Updating the Yuris Revenge Package:
