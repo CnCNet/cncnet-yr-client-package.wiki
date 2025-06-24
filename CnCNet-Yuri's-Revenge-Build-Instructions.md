@@ -1,4 +1,6 @@
-[Build & Package Workflow ](https://github.com/CnCNet/xna-cncnet-client/blob/develop/Docs/HowToUpdate.md)
+# Build & Package Workflow
+
+[Updating xna-client](https://github.com/CnCNet/xna-cncnet-client/blob/develop/Docs/HowToUpdate.md)
 
 Follow Steps 1-5 replacing `game-client-package` with `cncnet-yr-client-package`
 
